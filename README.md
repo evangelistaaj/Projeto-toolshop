@@ -24,6 +24,7 @@ Este repositório é a primeira parte do meu portfolio de automação de testes:
 |---|---|---|
 | **Projeto-toolshop** (este) | Interface (E2E) | Playwright + playwright-bdd |
 | [Projeto-toolshop-api](https://github.com/evangelistaaj/Projeto-toolshop-api) | API REST | Playwright (`APIRequestContext`) + Cucumber |
+| [Projeto-toolshop-java](https://github.com/evangelistaaj/Projeto-toolshop-java) | API REST | Java + REST Assured + Cucumber-JVM + JUnit |
 
 Os cenários são escritos primeiro como **testes funcionais em Gherkin (português)** e depois ligados à automação, seguindo o fluxo: **cenário funcional → step definitions → Page Objects**.
 
